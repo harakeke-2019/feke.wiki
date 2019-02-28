@@ -17,4 +17,20 @@ Please update as needed
         "niuean": "Koe kia"
     }
 ]
+
+# server side family route api response
+[
+    {
+        "id": 1,
+        "category_id": "1",
+        "english": "Baby",
+        "niuean": "Tama muke"
+    },
+    {
+        "id": 2,
+        "category_id": "1",
+        "english": "Sibling",
+        "niuean": "Lafu"
+    }
+]
 ```
