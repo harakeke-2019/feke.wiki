@@ -33,4 +33,22 @@ Please update as needed
         "niuean": "Lafu"
     }
 ]
+
+```
+# 19 server side Number Routes (output)
+```js
+[
+    {
+        "id": 3,
+        "category_id": "2",
+        "english": "Apple",
+        "niuean": "Fua apala"
+    },
+    {
+        "id": 4,
+        "category_id": "2",
+        "english": "Kumara",
+        "niuean": "Timala"
+    }
+]
 ```
