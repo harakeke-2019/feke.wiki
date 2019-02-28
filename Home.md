@@ -35,6 +35,22 @@ Please update as needed
 ]
 
 ```
+```js
+[
+    {
+        "id": 7,
+        "category_id": "4",
+        "english": "Ten",
+        "niuean": "Hogofulu"
+    },
+    {
+        "id": 8,
+        "category_id": "4",
+        "english": "One",
+        "niuean": "Taha"
+    }
+]
+```
 # 19 server side Number Routes (output)
 ```js
 [
