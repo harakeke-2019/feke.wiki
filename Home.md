@@ -1,6 +1,7 @@
 Welcome to the feke wiki!
 
 Please update as needed
+```js
 # 8 server side greeting route output 
 [
     {
@@ -16,3 +17,4 @@ Please update as needed
         "niuean": "Koe kia"
     }
 ]
+```
