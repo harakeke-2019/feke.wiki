@@ -10,7 +10,7 @@
 
 /feke/:fekeid
 * This route will contain the page that shows the current feke. Feke name, feke village and categories. 
-* On this page it will have a selection of the categories including: Greetings, Family and Foods. This GET route will retrieve the information from the db. 
+* On this page it will have a selection of the categories including: Greetings, Family and Foods.
 
 /greetings
 * This route will be an introduction to the greetings for you and your feke to learn. 
@@ -21,6 +21,9 @@
 
 /food
 * This route will be an introduction to food words. 
+
+/quiz
+* This route will be the route that displays the quiz. 
 
 
 
